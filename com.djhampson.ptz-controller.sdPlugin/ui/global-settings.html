@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>PTZ Controller - Global Settings</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/elgatosf/streamdeck@latest/css/sdpi.css">
+	<style>
+		.camera-list {
+			margin-top: 10px;
+		}
+		.camera-item {
+			display: flex;
+			align-items: center;
+			margin-bottom: 10px;
+			padding: 10px;
+			background-color: #2d2d2d;
+			border-radius: 4px;
+		}
+		.camera-label {
+			flex: 0 0 120px;
+			font-size: 12px;
+			color: #999;
+		}
+		.camera-id {
+			font-family: monospace;
+			font-size: 11px;
+		}
+		.camera-name-input {
+			flex: 1;
+			margin-left: 10px;
+		}
+		.refresh-button {
+			margin-top: 15px;
+			padding: 10px;
+			background-color: #0e99e0;
+			color: white;
+			border: none;
+			border-radius: 4px;
+			cursor: pointer;
+			width: 100%;
+			font-size: 14px;
+		}
+		.refresh-button:hover {
+			background-color: #0c7fb8;
+		}
+		.status-badge {
+			display: inline-block;
+			padding: 2px 8px;
+			border-radius: 3px;
+			font-size: 10px;
+			margin-left: 8px;
+		}
+		.status-connected {
+			background-color: #2e7d32;
+			color: white;
+		}
+		.status-offline {
+			background-color: #666;
+			color: white;
+		}
+	</style>
+</head>
+<body>
+	<div class="sdpi-wrapper">
+		<div class="sdpi-item">
+			<div class="sdpi-item-label">Camera Names</div>
+			<div class="sdpi-item-value">
+				Assign friendly names to your cameras for easy identification.
+			</div>
+		</div>
+
+		<div class="camera-list" id="camera-list">
+			<div style="color: #999; text-align: center; padding: 20px;">
+				Loading cameras...
+			</div>
+		</div>
+
+		<div class="sdpi-item">
+			<button class="refresh-button" id="refresh-button">
+				Refresh Camera List
+			</button>
+		</div>
+
+		<div class="sdpi-item">
+			<details>
+				<summary>About Camera Names</summary>
+				<p>Custom names help you identify cameras across all actions. For example, you might name cameras "Stage Left", "Pulpit", or "Choir".</p>
+				<p>Names are saved automatically and persist across Stream Deck restarts, even if cameras are unplugged and reconnected.</p>
+			</details>
+		</div>
+	</div>
+
+	<script src="global-settings.js"></script>
+</body>
+</html>

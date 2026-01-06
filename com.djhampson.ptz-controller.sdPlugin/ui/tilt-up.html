@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Tilt Up Settings</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/elgatosf/streamdeck@latest/css/sdpi.css">
+</head>
+<body>
+	<div class="sdpi-wrapper">
+		<div class="sdpi-item">
+			<div class="sdpi-item-label">Camera</div>
+			<select class="sdpi-item-value select" id="camera-select">
+				<option value="">Loading cameras...</option>
+			</select>
+		</div>
+
+		<div class="sdpi-item">
+			<div class="sdpi-item-label">Tilt Increment (degrees)</div>
+			<input class="sdpi-item-value" id="increment-input" type="number" min="1" max="45" value="10">
+		</div>
+
+		<div class="sdpi-item">
+			<div class="sdpi-item-label">Movement Mode</div>
+			<select class="sdpi-item-value select" id="mode-select">
+				<option value="momentary">Momentary (hold to move)</option>
+				<option value="continuous">Continuous (press to start/stop)</option>
+			</select>
+		</div>
+
+		<div class="sdpi-item">
+			<details>
+				<summary>About Movement Modes</summary>
+				<p><strong>Momentary:</strong> Camera tilts up while button is held down, stops when released.</p>
+				<p><strong>Continuous:</strong> Press once to start tilting, press again to stop.</p>
+			</details>
+		</div>
+	</div>
+
+	<script src="tilt-up.js"></script>
+</body>
+</html>

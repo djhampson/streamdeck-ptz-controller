@@ -1,0 +1,180 @@
+{
+	"Name": "PTZ Controller",
+	"Version": "0.1.0.0",
+	"Author": "DJHampson",
+	"Actions": [
+		{
+			"Name": "Counter",
+			"UUID": "com.djhampson.ptz-controller.increment",
+			"Icon": "imgs/actions/counter/icon",
+			"Tooltip": "Displays a count, which increments by one on press.",
+			"PropertyInspectorPath": "ui/increment-counter.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/counter/key",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Camera Status",
+			"UUID": "com.djhampson.ptz-controller.camera-status",
+			"Icon": "imgs/actions/counter/icon",
+			"Tooltip": "Shows connection status of a PTZ camera. Press to refresh.",
+			"PropertyInspectorPath": "ui/camera-status.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/counter/key",
+					"TitleAlignment": "middle"
+				},
+				{
+					"Image": "imgs/actions/counter/key",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Pan Left",
+			"UUID": "com.djhampson.ptz-controller.pan-left",
+			"Icon": "imgs/actions/counter/icon",
+			"Tooltip": "Pan the camera to the left",
+			"PropertyInspectorPath": "ui/pan-left.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/counter/key",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Pan Right",
+			"UUID": "com.djhampson.ptz-controller.pan-right",
+			"Icon": "imgs/actions/counter/icon",
+			"Tooltip": "Pan the camera to the right",
+			"PropertyInspectorPath": "ui/pan-right.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/counter/key",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Tilt Up",
+			"UUID": "com.djhampson.ptz-controller.tilt-up",
+			"Icon": "imgs/actions/counter/icon",
+			"Tooltip": "Tilt the camera up",
+			"PropertyInspectorPath": "ui/tilt-up.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/counter/key",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Tilt Down",
+			"UUID": "com.djhampson.ptz-controller.tilt-down",
+			"Icon": "imgs/actions/counter/icon",
+			"Tooltip": "Tilt the camera down",
+			"PropertyInspectorPath": "ui/tilt-down.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/counter/key",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Zoom In",
+			"UUID": "com.djhampson.ptz-controller.zoom-in",
+			"Icon": "imgs/actions/counter/icon",
+			"Tooltip": "Zoom the camera in",
+			"PropertyInspectorPath": "ui/zoom-in.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/counter/key",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Zoom Out",
+			"UUID": "com.djhampson.ptz-controller.zoom-out",
+			"Icon": "imgs/actions/counter/icon",
+			"Tooltip": "Zoom the camera out",
+			"PropertyInspectorPath": "ui/zoom-out.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/counter/key",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Camera Preset",
+			"UUID": "com.djhampson.ptz-controller.preset",
+			"Icon": "imgs/actions/counter/icon",
+			"Tooltip": "Save and recall camera preset positions",
+			"PropertyInspectorPath": "ui/preset.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/counter/key",
+					"TitleAlignment": "middle"
+				}
+			]
+		}
+	],
+	"Category": "PTZ Controller",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Description": "PTZ Controller via USB",
+	"Icon": "imgs/plugin/marketplace",
+	"PropertyInspectorPath": "ui/global-settings.html",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "6.9"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "12"
+		},
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "20",
+		"Debug": "enabled"
+	},
+	"UUID": "com.djhampson.ptz-controller"
+}

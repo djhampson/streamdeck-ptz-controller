@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Preset Settings</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/elgatosf/streamdeck@latest/css/sdpi.css">
+	<style>
+		.save-button {
+			margin-top: 10px;
+			padding: 10px;
+			background-color: #0e99e0;
+			color: white;
+			border: none;
+			border-radius: 4px;
+			cursor: pointer;
+			width: 100%;
+			font-size: 14px;
+		}
+		.save-button:hover {
+			background-color: #0c7fb8;
+		}
+		.save-button:disabled {
+			background-color: #666;
+			cursor: not-allowed;
+		}
+		.status-message {
+			margin-top: 10px;
+			padding: 8px;
+			border-radius: 4px;
+			font-size: 12px;
+			display: none;
+		}
+		.status-message.success {
+			background-color: #2e7d32;
+			color: white;
+			display: block;
+		}
+		.status-message.error {
+			background-color: #c62828;
+			color: white;
+			display: block;
+		}
+		.position-display {
+			margin-top: 10px;
+			padding: 8px;
+			background-color: #2d2d2d;
+			border-radius: 4px;
+			font-size: 12px;
+			font-family: monospace;
+		}
+	</style>
+</head>
+<body>
+	<div class="sdpi-wrapper">
+		<div class="sdpi-item">
+			<div class="sdpi-item-label">Camera</div>
+			<select class="sdpi-item-value select" id="camera-select">
+				<option value="">Loading cameras...</option>
+			</select>
+		</div>
+
+		<div class="sdpi-item">
+			<div class="sdpi-item-label">Preset Name</div>
+			<input class="sdpi-item-value" id="preset-name-input" type="text" placeholder="e.g., Wide Shot" value="Preset">
+		</div>
+
+		<div class="sdpi-item">
+			<div class="sdpi-item-label">Saved Position</div>
+			<div class="position-display" id="position-display">
+				No position saved
+			</div>
+		</div>
+
+		<div class="sdpi-item">
+			<button class="save-button" id="save-button" disabled>
+				Save Current Position
+			</button>
+			<div class="status-message" id="status-message"></div>
+		</div>
+
+		<div class="sdpi-item">
+			<details>
+				<summary>How to Use Presets</summary>
+				<p><strong>To Save:</strong> Position your camera where you want it, then click "Save Current Position".</p>
+				<p><strong>To Recall:</strong> Press the Stream Deck button to move the camera to the saved position.</p>
+				<p><strong>Note:</strong> Make sure your camera is connected before saving a position.</p>
+			</details>
+		</div>
+	</div>
+
+	<script src="preset.js"></script>
+</body>
+</html>
